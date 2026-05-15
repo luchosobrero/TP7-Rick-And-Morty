@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP7 - Rick and Morty</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="rm-header py-5 text-center">
+        <div class="d-flex justify-content-center mb-3">
+            <div class="portal-ring"></div>
+        </div>
+        <h1 class="titulo-principal">BUSCADOR DE PERSONAJES</h1>
+        <p class="subtitulo">RICK AND MORTY UNIVERSE — API EXPLORER</p>
+    </header>
+
+    <div class="container mt-4">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="text" id="busquedaInput" class="form-control input-busqueda" placeholder="Ingresá un nombre o un ID...">
+                    <button class="btn btn-buscar" type="button" id="btnBuscar">Buscar</button>
+                </div>
+                <p class="hint-text text-center mt-2">Ejemplo: Rick | 1</p>
+            </div>
+        </div>
+
+        <div class="row justify-content-center mt-5">
+            <div id="resultado" class="col-auto"></div>
+        </div>
+    </div>
+
+    <footer class="rm-footer text-center py-4 mt-5">
+        <p>Datos provistos por <a href="https://rickandmortyapi.com" target="_blank">rickandmortyapi.com</a></p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

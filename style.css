@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --rm-green:   #97CE4C;
+    --rm-blue:    #00B5CC;
+    --rm-dark:    #44281D;
+    --rm-alive:   #97CE4C;
+    --rm-dead:    #E63946;
+    --rm-unknown: #868e96;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    min-height: 100vh;
+}
+
+.rm-header {
+    background-color: #ffffff;
+    border-bottom: 4px solid var(--rm-green);
+    position: relative;
+    overflow: hidden;
+}
+
+.portal-ring {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #00B5CC 0%, #97CE4C 45%, transparent 46%);
+    box-shadow: 0 0 0 4px #97CE4C, 0 0 0 8px rgba(151, 206, 76, 0.3), 0 0 20px rgba(0, 181, 204, 0.4);
+    animation: pulsar 3s ease-in-out infinite;
+}
+
+@keyframes pulsar {
+    0%, 100% { box-shadow: 0 0 0 4px #97CE4C, 0 0 0 8px rgba(151,206,76,.3), 0 0 20px rgba(0,181,204,.4); }
+    50% { box-shadow: 0 0 0 6px #97CE4C, 0 0 0 14px rgba(151,206,76,.2), 0 0 40px rgba(0,181,204,.6); }
+}
+
+.titulo-principal {
+    font-family: 'Bangers', cursive;
+    font-size: 3.2rem;
+    letter-spacing: 4px;
+    color: var(--rm-dark);
+    text-shadow: 3px 3px 0 var(--rm-green);
+}
+
+.subtitulo {
+    color: var(--rm-blue);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.input-busqueda {
+    border: 2px solid var(--rm-green);
+    border-radius: 8px 0 0 8px !important;
+}
+
+.btn-buscar {
+    background-color: var(--rm-green);
+    color: #fff;
+    font-weight: 700;
+    border-radius: 0 8px 8px 0 !important;
+    padding: 12px 28px;
+}
+
+.btn-buscar:hover {
+    background-color: var(--rm-blue);
+    color: #fff;
+}
+
+.personaje-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.10);
+    width: 340px;
+    border-top: 6px solid var(--rm-unknown);
+    transition: transform 0.25s ease;
+}
+
+.personaje-card:hover { transform: translateY(-6px); }
+.personaje-card.alive { border-top-color: var(--rm-alive); }
+.personaje-card.dead { border-top-color: var(--rm-dead); }
+.personaje-card.unknown { border-top-color: var(--rm-unknown); }
+
+.card-img-personaje { width: 100%; height: 300px; object-fit: cover; }
+.card-body-rm { padding: 1.4rem; }
+.card-nombre { font-family: 'Bangers', cursive; font-size: 2rem; color: var(--rm-dark); }
+
+.badge-estado { padding: 4px 14px; border-radius: 20px; color: #fff; font-size: 0.8rem; font-weight: 700; }
+.badge-alive { background-color: var(--rm-alive); }
+.badge-dead { background-color: var(--rm-dead); }
+.badge-unknown { background-color: var(--rm-unknown); }
+
+.info-row { padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+.info-label { font-size: 0.7rem; color: #aaa; text-transform: uppercase; }
+.info-value { font-weight: 700; font-size: 0.9rem; }
+
+.msg-box { text-align: center; padding: 2rem; }
+.msg-texto { font-weight: 700; color: var(--rm-dark); }
